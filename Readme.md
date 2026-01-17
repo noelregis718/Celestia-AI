@@ -2,7 +2,7 @@
 >  Celestia AI is an advanced interview preparation tool specialized in generative AI. It assists candidates by generating relevant interview questions and providing insightful feedback based on their responses. This innovative solution is designed to enhance the interview preparation process, ensuring candidates are well-prepared and confident for their interviews.
 > 
 ## Project Overview
-![WhatsApp Image 2024-06-30 at 1 58 37 AM](https://github.com/SmritiSadhu/Celestia/assets/103137871/86826719-8d1f-4ea0-8086-7a116b7cb91f)
+![WhatsApp Image 2024-06-30 at 1 58 37 AM](https://github.com/noelregis718/Celestia/assets/103137871/86826719-8d1f-4ea0-8086-7a116b7cb91f)
 ## Getting started
 :bust_in_silhouette:**Setup For Client:**
 1. From root directory, Navigate to the client directory:
